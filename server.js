@@ -9,7 +9,6 @@ import {
   calcFundEstimate,
   getIndexData,
   clearCache,
-  getFundBenchmark,
 } from './services/market.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -43,17 +42,14 @@ app.get('/api/funds', async (req, res) => {
 
     // Collect all unique tickers across all funds
     const allTickers = new Set();
-    funds.forEach(f => {
-      f.holdings.forEach(h => allTickers.add(h.ticker));
-      allTickers.add(getFundBenchmark(f));
-    });
+    funds.forEach(f => f.holdings.forEach(h => allTickers.add(h.ticker)));
 
     // Fetch all quotes in batch
     const quotes = await getMultipleQuotes([...allTickers]);
 
     // Calculate estimates
     const result = funds.map(fund => {
-      const estimate = calcFundEstimate(fund, quotes);
+      const estimate = calcFundEstimate(fund.holdings, quotes);
       // Build holdings detail with current prices
       const holdingsDetail = fund.holdings.map(h => ({
         ...h,
