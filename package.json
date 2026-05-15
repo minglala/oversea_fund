@@ -1,0 +1,15 @@
+{
+  "name": "oversea-fund",
+  "version": "1.0.0",
+  "description": "海外基金盘前模型观察系统",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1",
+    "yahoo-finance2": "^2.13.0"
+  }
+}

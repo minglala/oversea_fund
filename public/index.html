@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="海外基金盘前模型观察 - 基于重仓股实时估值">
+  <title>海外基金盘前模型观察</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-title">
+      <h1>海外基金<span class="highlight-red">盘前</span>模型观察</h1>
+      <div class="header-meta">
+        <span class="meta-item">观察日：<strong id="observeDate">--</strong></span>
+        <span class="meta-item">生成：<strong id="generateTime">--</strong></span>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button class="btn btn-primary" id="btnRefresh" title="刷新数据">
+        <span class="btn-icon">↻</span> 刷新
+      </button>
+      <button class="btn btn-info" id="btnAutoUpdate" title="自动匹配并更新所有基金的重仓数据（约需10秒）">
+        <span class="btn-icon">⚡</span> 更新重仓
+      </button>
+      <button class="btn btn-success" id="btnAdd" title="新增基金">
+        <span class="btn-icon">+</span> 新增基金
+      </button>
+      <button class="btn btn-info" id="btnImport" title="导入数据">
+        <span class="btn-icon">↓</span> 导入数据
+      </button>
+    </div>
+  </header>
+
+  <!-- Loading overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <p>正在获取实时数据...</p>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Fund Table -->
+    <section class="table-section">
+      <div class="table-wrapper">
+        <table class="data-table" id="fundTable">
+          <thead>
+            <tr>
+              <th class="col-index">序号</th>
+              <th class="col-name">基金名称</th>
+              <th class="col-estimate">盘前模型观察</th>
+              <th class="col-info">模型观察基金信息</th>
+              <th class="col-actions">操作</th>
+            </tr>
+          </thead>
+          <tbody id="fundTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Index Table -->
+    <section class="table-section index-section">
+      <div class="table-wrapper">
+        <table class="data-table index-table" id="indexTable">
+          <thead>
+            <tr>
+              <th class="col-index">序号</th>
+              <th class="col-name">指数名称</th>
+              <th class="col-estimate">模型观察</th>
+              <th class="col-date">基准日或区间</th>
+            </tr>
+          </thead>
+          <tbody id="indexTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edit Fund Modal -->
+  <div class="modal-overlay" id="editModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">编辑基金</h2>
+        <button class="modal-close" id="btnModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="editFundId">
+        <div class="form-group">
+          <label for="editFundName">基金名称</label>
+          <input type="text" id="editFundName" placeholder="请输入基金名称">
+        </div>
+        <div class="form-group">
+          <label for="editPurchaseInfo">起购信息</label>
+          <input type="text" id="editPurchaseInfo" placeholder="如：100元、不限购/开放申购">
+        </div>
+        <div class="form-group">
+          <label>重仓股配置</label>
+          <div class="holdings-editor">
+            <table class="holdings-table">
+              <thead>
+                <tr>
+                  <th>股票代码</th>
+                  <th>股票名称</th>
+                  <th>权重(%)</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="holdingsTableBody">
+              </tbody>
+            </table>
+            <button class="btn btn-sm btn-success" id="btnAddHolding">+ 添加重仓股</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="btnModalCancel">取消</button>
+        <button class="btn btn-primary" id="btnModalSave">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Modal -->
+  <div class="modal-overlay" id="importModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>导入基金数据</h2>
+        <button class="modal-close" id="btnImportClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="import-info">
+          <h3>支持格式</h3>
+          <div class="format-tabs">
+            <div class="format-tab">
+              <h4>JSON 格式</h4>
+              <pre class="code-block">[
+  {
+    "name": "基金名称",
+    "purchaseInfo": "100元",
+    "holdings": [
+      {"ticker":"AAPL","name":"苹果","weight":15.0}
+    ]
+  }
+]</pre>
+            </div>
+            <div class="format-tab">
+              <h4>CSV 格式</h4>
+              <pre class="code-block">基金名称,起购信息,重仓股代码,重仓股名称,权重
+广发基金,100元,AAPL,苹果,15.0
+广发基金,100元,MSFT,微软,12.0</pre>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="importFile">选择文件</label>
+          <div class="file-upload-area" id="fileUploadArea">
+            <span class="upload-icon">📁</span>
+            <p>点击或拖拽文件到此处</p>
+            <p class="upload-hint">支持 .json 或 .csv 文件</p>
+            <input type="file" id="importFile" accept=".json,.csv" hidden>
+          </div>
+          <p class="selected-file" id="selectedFile"></p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="btnImportCancel">取消</button>
+        <button class="btn btn-primary" id="btnImportSubmit">导入</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Holdings Detail Modal -->
+  <div class="modal-overlay" id="detailModal">
+    <div class="modal modal-wide">
+      <div class="modal-header">
+        <h2 id="detailTitle">重仓股明细</h2>
+        <button class="modal-close" id="btnDetailClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <table class="data-table detail-table">
+          <thead>
+            <tr>
+              <th>股票代码</th>
+              <th>股票名称</th>
+              <th>权重(%)</th>
+              <th>实时涨跌幅</th>
+              <th>贡献</th>
+            </tr>
+          </thead>
+          <tbody id="detailTableBody">
+          </tbody>
+        </table>
+        <div class="detail-summary" id="detailSummary"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="btnDetailOk">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

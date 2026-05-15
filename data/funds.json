@@ -1,0 +1,1816 @@
+[
+  {
+    "id": 1,
+    "name": "广发道琼斯石油指数人民币C",
+    "holdings": [
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 18.27
+      },
+      {
+        "ticker": "EOG",
+        "name": "EOG能源",
+        "weight": 8.73
+      },
+      {
+        "ticker": "PSX",
+        "name": "Phillips 66",
+        "weight": 8.16
+      },
+      {
+        "ticker": "MPC",
+        "name": "马拉松原油",
+        "weight": 6.55
+      },
+      {
+        "ticker": "VLO",
+        "name": "瓦莱罗能源",
+        "weight": 4.38
+      },
+      {
+        "ticker": "DVN",
+        "name": "戴文能源",
+        "weight": 4.18
+      },
+      {
+        "ticker": "FANG",
+        "name": "Diamondback Energy Inc",
+        "weight": 3.94
+      },
+      {
+        "ticker": "TPL",
+        "name": "Texas Pacific Land Corp",
+        "weight": 3.74
+      },
+      {
+        "ticker": "CTRA",
+        "name": "Coterra Energy Inc",
+        "weight": 3.71
+      },
+      {
+        "ticker": "EQT",
+        "name": "EQT能源",
+        "weight": 3.49
+      }
+    ],
+    "purchaseInfo": "暂停申购"
+  },
+  {
+    "id": 2,
+    "name": "博时标普石油天然气勘探及生产精选行业指数发起(QDII)A人民币",
+    "holdings": [
+      {
+        "ticker": "APA",
+        "name": "阿帕奇石油",
+        "weight": 2.5
+      },
+      {
+        "ticker": "VG",
+        "name": "Venture Global Inc-A",
+        "weight": 2.46
+      },
+      {
+        "ticker": "SM",
+        "name": "SM Energy Co",
+        "weight": 2.36
+      },
+      {
+        "ticker": "MUR",
+        "name": "墨菲石油",
+        "weight": 2.35
+      },
+      {
+        "ticker": "OXY",
+        "name": "西方石油",
+        "weight": 2.27
+      },
+      {
+        "ticker": "CHRD",
+        "name": "Chord Energy Corp",
+        "weight": 2.21
+      },
+      {
+        "ticker": "PBF",
+        "name": "PBF Energy Inc-A",
+        "weight": 2.2
+      },
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 2.19
+      },
+      {
+        "ticker": "MTDR",
+        "name": "Matador Resources Co",
+        "weight": 2.18
+      },
+      {
+        "ticker": "CTRA",
+        "name": "Coterra Energy Inc",
+        "weight": 2.17
+      }
+    ],
+    "purchaseInfo": "未知"
+  },
+  {
+    "id": 3,
+    "name": "华宝标普油气上游股票美元A",
+    "holdings": [
+      {
+        "ticker": "APA",
+        "name": "阿帕奇石油",
+        "weight": 2.79
+      },
+      {
+        "ticker": "VG",
+        "name": "Venture Global Inc-A",
+        "weight": 2.74
+      },
+      {
+        "ticker": "SM",
+        "name": "SM Energy Co",
+        "weight": 2.64
+      },
+      {
+        "ticker": "MUR",
+        "name": "墨菲石油",
+        "weight": 2.63
+      },
+      {
+        "ticker": "OXY",
+        "name": "西方石油",
+        "weight": 2.54
+      },
+      {
+        "ticker": "CHRD",
+        "name": "Chord Energy Corp",
+        "weight": 2.47
+      },
+      {
+        "ticker": "PBF",
+        "name": "PBF Energy Inc-A",
+        "weight": 2.46
+      },
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 2.45
+      },
+      {
+        "ticker": "MTDR",
+        "name": "Matador Resources Co",
+        "weight": 2.44
+      },
+      {
+        "ticker": "CTRA",
+        "name": "Coterra Energy Inc",
+        "weight": 2.43
+      }
+    ],
+    "purchaseInfo": "10元"
+  },
+  {
+    "id": 4,
+    "name": "广发生物科技指数人民币(QDII)A",
+    "holdings": [
+      {
+        "ticker": "GILD",
+        "name": "吉利德科学",
+        "weight": 8.66
+      },
+      {
+        "ticker": "VRTX",
+        "name": "福泰制药",
+        "weight": 8.05
+      },
+      {
+        "ticker": "AMGN",
+        "name": "安进",
+        "weight": 7.96
+      },
+      {
+        "ticker": "REGN",
+        "name": "再生元制药",
+        "weight": 5.74
+      },
+      {
+        "ticker": "ALNY",
+        "name": "Alnylam Pharmaceuticals Inc",
+        "weight": 3.14
+      },
+      {
+        "ticker": "INSM",
+        "name": "Insmed Inc",
+        "weight": 2.51
+      },
+      {
+        "ticker": "BIIB",
+        "name": "生化基因",
+        "weight": 1.93
+      },
+      {
+        "ticker": "UTHR",
+        "name": "联合治疗",
+        "weight": 1.84
+      },
+      {
+        "ticker": "ARGX",
+        "name": "argenx SE ADR",
+        "weight": 1.53
+      },
+      {
+        "ticker": "RPRX",
+        "name": "Royalty Pharma plc-A",
+        "weight": 1.47
+      }
+    ],
+    "purchaseInfo": "10元"
+  },
+  {
+    "id": 5,
+    "name": "长信标普100等权重指数美元",
+    "holdings": [
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 0.96
+      },
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 0.95
+      },
+      {
+        "ticker": "XOM",
+        "name": "埃克森美孚",
+        "weight": 0.94
+      },
+      {
+        "ticker": "CVX",
+        "name": "雪佛龙",
+        "weight": 0.91
+      },
+      {
+        "ticker": "T",
+        "name": "美国电话电报",
+        "weight": 0.9
+      },
+      {
+        "ticker": "MDLZ",
+        "name": "亿滋国际",
+        "weight": 0.87
+      },
+      {
+        "ticker": "MRK",
+        "name": "默沙东",
+        "weight": 0.87
+      },
+      {
+        "ticker": "CRCL",
+        "name": "Circle Internet Group Inc-A",
+        "weight": 0.87
+      },
+      {
+        "ticker": "WFC",
+        "name": "富国银行",
+        "weight": 0.87
+      },
+      {
+        "ticker": "C",
+        "name": "花旗集团",
+        "weight": 0.87
+      }
+    ],
+    "purchaseInfo": "100.00万元"
+  },
+  {
+    "id": 6,
+    "name": "大成标普500等权重指数(QDII)C美元",
+    "holdings": [
+      {
+        "ticker": "APA",
+        "name": "阿帕奇石油",
+        "weight": 0.24
+      },
+      {
+        "ticker": "DOW",
+        "name": "陶氏",
+        "weight": 0.23
+      },
+      {
+        "ticker": "LYB",
+        "name": "利安德巴塞尔工业",
+        "weight": 0.23
+      },
+      {
+        "ticker": "CIEN",
+        "name": "Ciena科技",
+        "weight": 0.22
+      },
+      {
+        "ticker": "OXY",
+        "name": "西方石油",
+        "weight": 0.22
+      },
+      {
+        "ticker": "EOG",
+        "name": "EOG能源",
+        "weight": 0.21
+      },
+      {
+        "ticker": "FANG",
+        "name": "Diamondback Energy Inc",
+        "weight": 0.21
+      },
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 0.21
+      },
+      {
+        "ticker": "DAL",
+        "name": "达美航空",
+        "weight": 0.21
+      },
+      {
+        "ticker": "DELL",
+        "name": "戴尔科技",
+        "weight": 0.21
+      }
+    ],
+    "purchaseInfo": "1000元"
+  },
+  {
+    "id": 7,
+    "name": "华宝标普美国消费美元",
+    "holdings": [
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 22.37
+      },
+      {
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "weight": 18.03
+      },
+      {
+        "ticker": "HD",
+        "name": "家得宝",
+        "weight": 5.65
+      },
+      {
+        "ticker": "MCD",
+        "name": "麦当劳",
+        "weight": 4.27
+      },
+      {
+        "ticker": "TJX",
+        "name": "The TJX Companies Inc",
+        "weight": 4.2
+      },
+      {
+        "ticker": "BKNG",
+        "name": "Booking Holdings",
+        "weight": 3.21
+      },
+      {
+        "ticker": "LOW",
+        "name": "劳氏",
+        "weight": 3.14
+      },
+      {
+        "ticker": "SBUX",
+        "name": "星巴克",
+        "weight": 2.41
+      },
+      {
+        "ticker": "ORLY",
+        "name": "奥莱利",
+        "weight": 1.84
+      },
+      {
+        "ticker": "MAR",
+        "name": "万豪国际",
+        "weight": 1.7
+      }
+    ],
+    "purchaseInfo": "500元"
+  },
+  {
+    "id": 8,
+    "name": "交银环球精选混合",
+    "holdings": [
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 12
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 10.5
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌",
+        "weight": 8
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 7.5
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "weight": 6.5
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 6
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 5
+      }
+    ],
+    "purchaseInfo": "不限购/开放申购"
+  },
+  {
+    "id": 9,
+    "name": "中银全球策略(QDII-FOF)A",
+    "holdings": [
+      {
+        "ticker": "BRK_B",
+        "name": "伯克希尔哈撒韦-B",
+        "weight": 1.85
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 0.74
+      },
+      {
+        "ticker": "COP",
+        "name": "康菲石油",
+        "weight": 0.51
+      },
+      {
+        "ticker": "CAT",
+        "name": "卡特彼勒",
+        "weight": 0.46
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 0.45
+      },
+      {
+        "ticker": "XOM",
+        "name": "埃克森美孚",
+        "weight": 0.44
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 0.34
+      },
+      {
+        "ticker": "AMAT",
+        "name": "应用材料",
+        "weight": 0.22
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 0.17
+      },
+      {
+        "ticker": "WDC",
+        "name": "西部数据",
+        "weight": 0.17
+      }
+    ],
+    "purchaseInfo": "500.00万元"
+  },
+  {
+    "id": 10,
+    "name": "易方达标普信息科技指数(QDII-LOF)A(美元现汇)",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 20.16
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 17.73
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 13.08
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 6.98
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 1.81
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc-A",
+        "weight": 1.59
+      },
+      {
+        "ticker": "AMD",
+        "name": "超威半导体",
+        "weight": 1.58
+      },
+      {
+        "ticker": "CSCO",
+        "name": "思科",
+        "weight": 1.46
+      },
+      {
+        "ticker": "AMAT",
+        "name": "应用材料",
+        "weight": 1.29
+      },
+      {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "weight": 1.27
+      }
+    ],
+    "purchaseInfo": "10元"
+  },
+  {
+    "id": 11,
+    "name": "嘉实美国成长股票人民币",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9.97
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 9.75
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 6.2
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 6.17
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 4.86
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 4.04
+      },
+      {
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "weight": 3.1
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 2.9
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms Inc-A",
+        "weight": 2.84
+      },
+      {
+        "ticker": "LLY",
+        "name": "礼来",
+        "weight": 2.34
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 12,
+    "name": "工银全球精选股票(QDII)",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 4.18
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 3.5
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 2.69
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 2.44
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 2.07
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 1.8
+      },
+      {
+        "ticker": "BATS",
+        "name": "英美烟草",
+        "weight": 1.75
+      },
+      {
+        "ticker": "LLY",
+        "name": "礼来",
+        "weight": 1.48
+      },
+      {
+        "ticker": "FR0000073272",
+        "name": "赛峰股份有限公司",
+        "weight": 1.48
+      },
+      {
+        "ticker": "JBL",
+        "name": "捷普",
+        "weight": 1.47
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 13,
+    "name": "嘉实全球价值股票(QDII)美元现汇",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 4.59
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 3.04
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 2.69
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 2.18
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 1.45
+      },
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova Inc",
+        "weight": 1.44
+      },
+      {
+        "ticker": "WDC",
+        "name": "西部数据",
+        "weight": 1.24
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 1.21
+      },
+      {
+        "ticker": "GE",
+        "name": "GE航空航天",
+        "weight": 1.05
+      },
+      {
+        "ticker": "RR.",
+        "name": "劳斯莱斯",
+        "weight": 1.02
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 14,
+    "name": "汇添富全球移动互联混合(QDII)人民币A",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 8.96
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 8.14
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 5
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 4.84
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 4.45
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 3.89
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms Inc-A",
+        "weight": 3.48
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 3.34
+      },
+      {
+        "ticker": "NFLX",
+        "name": "奈飞",
+        "weight": 2.36
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 2.21
+      }
+    ],
+    "purchaseInfo": "5000元"
+  },
+  {
+    "id": 15,
+    "name": "华宝纳斯达克精选股票发起式(QDII)A",
+    "holdings": [
+      {
+        "ticker": "NFLX",
+        "name": "奈飞",
+        "weight": 9.32
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9.28
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 7.76
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 7.5
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 7.43
+      },
+      {
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "weight": 7.33
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 6.82
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 6.34
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms Inc-A",
+        "weight": 5.77
+      },
+      {
+        "ticker": "MRVL",
+        "name": "迈威尔科技",
+        "weight": 4.96
+      }
+    ],
+    "purchaseInfo": "1000元"
+  },
+  {
+    "id": 16,
+    "name": "天弘全球高端制造混合(QDII)A",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 3.65
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 3.07
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 2.77
+      },
+      {
+        "ticker": "TSEM",
+        "name": "Tower半导体",
+        "weight": 2.75
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 2.69
+      },
+      {
+        "ticker": "300308",
+        "name": "中际旭创",
+        "weight": 2.44
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "weight": 2.28
+      },
+      {
+        "ticker": "300502",
+        "name": "新易盛",
+        "weight": 2.23
+      },
+      {
+        "ticker": "300476",
+        "name": "胜宏科技",
+        "weight": 2.21
+      },
+      {
+        "ticker": "JP3684400009",
+        "name": "Nitto Boseki Co Ltd",
+        "weight": 2.04
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 17,
+    "name": "银华海外数字经济量化选股混合发起式(QDII)A",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9.26
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 8.06
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 6.37
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 5.62
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 4.69
+      },
+      {
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "weight": 4.63
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 3.92
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 3.9
+      },
+      {
+        "ticker": "AMD",
+        "name": "超威半导体",
+        "weight": 3.71
+      },
+      {
+        "ticker": "MSFT",
+        "name": "微软",
+        "weight": 3.64
+      }
+    ],
+    "purchaseInfo": "10.00万元"
+  },
+  {
+    "id": 18,
+    "name": "华宝海外新能源汽车股票发起式(QDII)A",
+    "holdings": [
+      {
+        "ticker": "NIO",
+        "name": "蔚来",
+        "weight": 10.17
+      },
+      {
+        "ticker": "CVNA",
+        "name": "Carvana Co-A",
+        "weight": 9.74
+      },
+      {
+        "ticker": "RIVN",
+        "name": "Rivian Automotive Inc-A",
+        "weight": 9.65
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 9.64
+      },
+      {
+        "ticker": "RACE",
+        "name": "法拉利",
+        "weight": 9.58
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9.46
+      },
+      {
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "weight": 9.33
+      },
+      {
+        "ticker": "PONY",
+        "name": "小马智行",
+        "weight": 6.9
+      },
+      {
+        "ticker": "3750.HK",
+        "name": "宁德时代",
+        "weight": 6.39
+      },
+      {
+        "ticker": "MRVL",
+        "name": "迈威尔科技",
+        "weight": 4.81
+      }
+    ],
+    "purchaseInfo": "1.00万元"
+  },
+  {
+    "id": 19,
+    "name": "广发全球精选股票(QDII)美元A",
+    "holdings": [
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 5.21
+      },
+      {
+        "ticker": "2513.HK",
+        "name": "智谱",
+        "weight": 5.1
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 4.94
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 4.47
+      },
+      {
+        "ticker": "AAPL",
+        "name": "苹果",
+        "weight": 4.07
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 4.02
+      },
+      {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "weight": 4.01
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 3.54
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 3.27
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 3.26
+      }
+    ],
+    "purchaseInfo": "2000元"
+  },
+  {
+    "id": 20,
+    "name": "华夏全球科技先锋混合(QDII)C",
+    "holdings": [
+      {
+        "ticker": "CIEN",
+        "name": "Ciena科技",
+        "weight": 5.56
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 4.87
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 4.72
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "weight": 4.59
+      },
+      {
+        "ticker": "VIAV",
+        "name": "Viavi Solutions Inc",
+        "weight": 4.52
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 4.15
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 2.66
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 2.3
+      },
+      {
+        "ticker": "AEIS",
+        "name": "先进能源工业",
+        "weight": 1.63
+      },
+      {
+        "ticker": "TER",
+        "name": "泰瑞达",
+        "weight": 1.62
+      }
+    ],
+    "purchaseInfo": "5000元"
+  },
+  {
+    "id": 21,
+    "name": "创金合信全球芯片产业股票发起(QDII)A",
+    "holdings": [
+      {
+        "ticker": "0981.HK",
+        "name": "中芯国际",
+        "weight": 6.68
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 4.87
+      },
+      {
+        "ticker": "1347.HK",
+        "name": "华虹半导体",
+        "weight": 4.87
+      },
+      {
+        "ticker": "TXN",
+        "name": "德州仪器",
+        "weight": 4.44
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 4.38
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 4.07
+      },
+      {
+        "ticker": "AMAT",
+        "name": "应用材料",
+        "weight": 4.03
+      },
+      {
+        "ticker": "9988.HK",
+        "name": "阿里巴巴-W",
+        "weight": 3.73
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 3.45
+      },
+      {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "weight": 2.63
+      }
+    ],
+    "purchaseInfo": "不限购/开放申购"
+  },
+  {
+    "id": 22,
+    "name": "长城全球新能源车股票发起式(QDII)C",
+    "holdings": [
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 7.44
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 7.27
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 6.99
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 6.33
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 5.95
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 5.45
+      },
+      {
+        "ticker": "AMZN",
+        "name": "亚马逊",
+        "weight": 5.04
+      },
+      {
+        "ticker": "KLAC",
+        "name": "科磊",
+        "weight": 4.54
+      },
+      {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "weight": 4.23
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 4.2
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 23,
+    "name": "华宝致远混合(QDII)A",
+    "holdings": [
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 7.79
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 7.07
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 5.47
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 4.53
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 4.15
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 3.96
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 3.89
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 2.96
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "weight": 2.66
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 2.36
+      }
+    ],
+    "purchaseInfo": "2000元"
+  },
+  {
+    "id": 24,
+    "name": "富国全球科技互联网股票(QDII)C",
+    "holdings": [
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 10.06
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 9.8
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 8.56
+      },
+      {
+        "ticker": "9899.HK",
+        "name": "网易云音乐",
+        "weight": 8.17
+      },
+      {
+        "ticker": "AMD",
+        "name": "超威半导体",
+        "weight": 7.4
+      },
+      {
+        "ticker": "0522.HK",
+        "name": "ASMPT",
+        "weight": 6.29
+      },
+      {
+        "ticker": "000660",
+        "name": "SK海力士",
+        "weight": 4.11
+      },
+      {
+        "ticker": "INTC",
+        "name": "英特尔",
+        "weight": 3.66
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 3.58
+      },
+      {
+        "ticker": "005930",
+        "name": "三星电子",
+        "weight": 3.33
+      }
+    ],
+    "purchaseInfo": "500.00万元"
+  },
+  {
+    "id": 25,
+    "name": "浦银安盛全球智能科技(QDII)A",
+    "holdings": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 8.22
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 6.4
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 6.04
+      },
+      {
+        "ticker": "WDC",
+        "name": "西部数据",
+        "weight": 5.19
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "weight": 5.17
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 5.13
+      },
+      {
+        "ticker": "INTC",
+        "name": "英特尔",
+        "weight": 4.34
+      },
+      {
+        "ticker": "285AJP",
+        "name": "铠侠控股株式会社",
+        "weight": 3.71
+      },
+      {
+        "ticker": "NFLX",
+        "name": "奈飞",
+        "weight": 3.55
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 3.25
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 26,
+    "name": "嘉实全球产业升级股票发起式(QDII)A",
+    "holdings": [
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 5.37
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 4.85
+      },
+      {
+        "ticker": "MRVL",
+        "name": "迈威尔科技",
+        "weight": 4.37
+      },
+      {
+        "ticker": "688498",
+        "name": "源杰科技",
+        "weight": 4.25
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 3.79
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 3.7
+      },
+      {
+        "ticker": "688256",
+        "name": "寒武纪",
+        "weight": 3.66
+      },
+      {
+        "ticker": "KLAC",
+        "name": "科磊",
+        "weight": 3.44
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 3.39
+      },
+      {
+        "ticker": "AMD",
+        "name": "超威半导体",
+        "weight": 3.33
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 27,
+    "name": "易方达全球成长精选混合(QDII)人民币A",
+    "holdings": [
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 8.88
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 8.68
+      },
+      {
+        "ticker": "300502",
+        "name": "新易盛",
+        "weight": 6.02
+      },
+      {
+        "ticker": "300308",
+        "name": "中际旭创",
+        "weight": 4.67
+      },
+      {
+        "ticker": "AXTI",
+        "name": "AXT Inc",
+        "weight": 4.67
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 4.67
+      },
+      {
+        "ticker": "688498",
+        "name": "源杰科技",
+        "weight": 4.49
+      },
+      {
+        "ticker": "TSEM",
+        "name": "Tower半导体",
+        "weight": 3.72
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 3.36
+      },
+      {
+        "ticker": "002384",
+        "name": "东山精密",
+        "weight": 2.67
+      }
+    ],
+    "purchaseInfo": "20元"
+  },
+  {
+    "id": 28,
+    "name": "国富全球科技互联混合(QDII)人民币A",
+    "holdings": [
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 7.69
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 7.03
+      },
+      {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "weight": 7.02
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 6.79
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 6.49
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 5.86
+      },
+      {
+        "ticker": "TSEM",
+        "name": "Tower半导体",
+        "weight": 5.01
+      },
+      {
+        "ticker": "MKSI",
+        "name": "MKS Inc",
+        "weight": 4.68
+      },
+      {
+        "ticker": "TTMI",
+        "name": "TTM科技",
+        "weight": 4.48
+      },
+      {
+        "ticker": "INTC",
+        "name": "英特尔",
+        "weight": 3.16
+      }
+    ],
+    "purchaseInfo": "100元"
+  },
+  {
+    "id": 29,
+    "name": "华夏移动互联混合人民币",
+    "holdings": [
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "weight": 7.54
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 7.13
+      },
+      {
+        "ticker": "MU",
+        "name": "美光科技",
+        "weight": 6.58
+      },
+      {
+        "ticker": "ONTO",
+        "name": "Onto Innovation Inc",
+        "weight": 5.85
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 5.79
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 5.12
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 4.76
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 4.11
+      },
+      {
+        "ticker": "INTC",
+        "name": "英特尔",
+        "weight": 3.45
+      },
+      {
+        "ticker": "AAOI",
+        "name": "应用光电",
+        "weight": 3.02
+      }
+    ],
+    "purchaseInfo": "1000元"
+  },
+  {
+    "id": 30,
+    "name": "易方达亚洲精选股票",
+    "holdings": [
+      {
+        "ticker": "1179.HK",
+        "name": "华住集团-S",
+        "weight": 9.81
+      },
+      {
+        "ticker": "0883.HK",
+        "name": "中国海洋石油",
+        "weight": 9.48
+      },
+      {
+        "ticker": "005930",
+        "name": "三星电子",
+        "weight": 9.18
+      },
+      {
+        "ticker": "0700.HK",
+        "name": "腾讯控股",
+        "weight": 8.77
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌-A",
+        "weight": 8.41
+      },
+      {
+        "ticker": "FUTU",
+        "name": "富途控股",
+        "weight": 7.65
+      },
+      {
+        "ticker": "000660",
+        "name": "SK海力士",
+        "weight": 7.59
+      },
+      {
+        "ticker": "9988.HK",
+        "name": "阿里巴巴-W",
+        "weight": 7.13
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 6.79
+      },
+      {
+        "ticker": "ASML",
+        "name": "阿斯麦",
+        "weight": 5.19
+      }
+    ],
+    "purchaseInfo": "500.00万元"
+  },
+  {
+    "id": 31,
+    "name": "易方达全球优质企业混合(QDII)A(美元现汇份额)",
+    "holdings": [
+      {
+        "ticker": "0100.HK",
+        "name": "MINIMAX-W",
+        "weight": 6.85
+      },
+      {
+        "ticker": "6869.HK",
+        "name": "长飞光纤光缆",
+        "weight": 6.31
+      },
+      {
+        "ticker": "688519",
+        "name": "南亚新材",
+        "weight": 5.5
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 4.46
+      },
+      {
+        "ticker": "300502",
+        "name": "新易盛",
+        "weight": 3.69
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 3.58
+      },
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 3.18
+      },
+      {
+        "ticker": "GOOG",
+        "name": "谷歌-C",
+        "weight": 3.02
+      },
+      {
+        "ticker": "002384",
+        "name": "东山精密",
+        "weight": 2.94
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 2.24
+      }
+    ],
+    "purchaseInfo": "5.00万元"
+  },
+  {
+    "id": 32,
+    "name": "建信新兴市场混合(QDII)C",
+    "holdings": [
+      {
+        "ticker": "TSM",
+        "name": "台积电",
+        "weight": 10.26
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "weight": 10.14
+      },
+      {
+        "ticker": "000660",
+        "name": "SK海力士",
+        "weight": 8.65
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "weight": 8.52
+      },
+      {
+        "ticker": "005930",
+        "name": "三星电子",
+        "weight": 6.76
+      },
+      {
+        "ticker": "SNDK",
+        "name": "闪迪",
+        "weight": 4.91
+      },
+      {
+        "ticker": "GLW",
+        "name": "康宁",
+        "weight": 4.29
+      },
+      {
+        "ticker": "WDC",
+        "name": "西部数据",
+        "weight": 3.73
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "weight": 3.58
+      },
+      {
+        "ticker": "MPWR",
+        "name": "Monolithic Power Systems Inc",
+        "weight": 3.49
+      }
+    ],
+    "purchaseInfo": "20元"
+  }
+]
